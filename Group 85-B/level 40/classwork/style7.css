@@ -1,0 +1,5 @@
+.div7 {
+    width: 100px;
+    height: 100px;
+    background: radial-gradient(ellipse ,blue, orange, purple);
+}

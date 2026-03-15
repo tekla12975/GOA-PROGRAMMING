@@ -1,0 +1,6 @@
+.div1 {
+    width: 500px;
+    height: 500px;
+    border: 1px, black;
+ background: linear-gradient(to right, red ,blue); 
+}
