@@ -1,4 +1,4 @@
-name="Salome"
-age=15
+name="tekla"
+age=14
 
 print(name,age)

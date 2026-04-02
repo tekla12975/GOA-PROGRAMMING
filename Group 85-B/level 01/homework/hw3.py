@@ -1,2 +1,2 @@
-name="Salome"
+name="tekla"
 print("hello",name)

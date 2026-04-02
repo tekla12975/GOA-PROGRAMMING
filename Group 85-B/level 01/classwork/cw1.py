@@ -1,3 +1,3 @@
-surname="Giorgadze"
+surname="janadze"
 
 print(surname)
