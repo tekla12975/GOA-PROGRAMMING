@@ -14,4 +14,4 @@ Boolean
 undefined
 null
 
-let name=null;
+let name=null

@@ -6,4 +6,4 @@
 let price = prompt("შეიყვანეთ პროდუქტის საწყისი ფასი");
 let discount = prompt("შეიყვანეთ ფასდაკლების პროცენტი");
 let finalPrice = price - (price * discount / 100);
-alert("თქვენი ნივთის საოლოო ფასი არის: " + finalPrice + " ლარი");
+alert("თქვენი ნივთის საბოლოო ფასი არის: " + finalPrice + " ლარი");

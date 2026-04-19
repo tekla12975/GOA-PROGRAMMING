@@ -4,3 +4,4 @@ let age=14;
 name="yiyliyo";
 age=15;
 console.log(name)
+console.log(age)
