@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.html">
+    <style>
+        body {
+            background-color: #020617;
+        }
+        movies {
+    padding: 40px;
+    text-align: center;
+}
+.movie-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    padding: 20px;
+}
+
+.movie-card {
+    position: relative;
+    height: 320px;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+
+.movie-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s ease;
+}
+
+
+.overlay {
+    position: absolute;
+    bottom: -100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.9), rgba(0,0,0,0.3));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    transition: 0.4s ease;
+}
+
+
+.movie-card:hover img {
+    transform: scale(1.1);
+}
+
+.movie-card:hover .overlay {
+    bottom: 0;
+}
+
+.overlay h3 {
+    color: white;
+    font-size: 20px;
+}
+
+.overlay button {
+    padding: 10px 20px;
+    border: none;
+    background: red;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.overlay button:hover {
+    background: darkred;
+}
+    </style>
+</head>
+<body>
+    <section class="movies">
+
+        <h2>Now Showing</h2>
+    
+        <div class="movie-container">
+    
+            <div class="movie-card">
+                <img src="img1.jpeg">
+                <div class="overlay">
+                    <h3>Drama</h3>
+                    <button>ყიდვა </button>
+                </div>
+            </div>
+    
+            <div class="movie-card">
+                <img src="img2.jpg">
+                <div class="overlay">
+                    <h3>prison break</h3>
+                    <button>ყიდვა</button>
+                </div>
+            </div>
+    
+            <div class="movie-card">
+                <img src="img3.jpeg">
+                <div class="overlay">
+                    <h3>Avatar</h3>
+                    <button>ყიდვა</button>
+                </div>
+            </div>
+    
+            <div class="movie-card">
+                <img src="img4.jpg">
+                <div class="overlay">
+                    <h3>Me before you</h3>
+                    <button>ყიდვა</button>
+                </div>
+            </div>
+    
+            <div class="movie-card">
+                <img src="img5.jpg">
+                <div class="overlay">
+                    <h3>The devil wears prada</h3>
+                    <button>ყიდვა</button>
+                </div>
+            </div>
+    
+            <div class="movie-card">
+                <img src="img6.jpg">
+                <div class="overlay">
+                    <h3>10 things i hate about you</h3>
+                    <button>ყიდვა</button>
+                </div>
+            </div>
+    
+            <div class="movie-card">
+                <img src="img7.jpg">
+                <div class="overlay">
+                    <h3>Transformers one</h3>
+                    <button>ყიდვა</button>
+                </div>
+            </div>
+    
+            <div class="movie-card">
+                <img src="img8.jpg">
+                <div class="overlay">
+                    <h3>Iron Man</h3>
+                    <button>ყიდვა</button>
+                </div>
+            </div>
+    
+            <div class="movie-card">
+                <img src="img9.jpeg">
+                <div class="overlay">
+                    <h3>Guardians of the galaxy</h3>
+                    <button>ყიდვა</button>
+                </div>
+            </div>
+    
+            <div class="movie-card">
+                <img src="img10.webp">
+                <div class="overlay">
+                    <h3>Micale jackson</h3>
+                    <button>ყიდვა</button>
+                </div>
+            </div>
+    
+            <div class="movie-card">
+                <img src="img11.jpeg">
+                <div class="overlay">
+                    <h3>My little pony</h3>
+                    <button>ყიდვა</button>
+                </div>
+            </div>
+    
+            <div class="movie-card">
+                <img src="img12.jpg">
+                <div class="overlay">
+                    <h3>How to make 1m before grandma dies</h3>
+                    <button>ყიდვა</button>
+                </div>
+            </div>
+    
+            <div class="movie-card">
+                <img src="img13.jpg">
+                <div class="overlay">
+                    <h3>Fnaf2</h3>
+                    <button>ყიდვა</button>
+                </div>
+            </div>
+    
+            <div class="movie-card">
+                <img src="img14.jpg">
+                <div class="overlay">
+                    <h3></h3>
+                    <button>ყიდვა</button>
+                </div>
+            </div>
+    
+            <div class="movie-card">
+                <img src="img15.jpg">
+                <div class="overlay">
+                    <h3>Matrix</h3>
+                    <button>ყიდვა</button>
+                </div>
+    
+            </div>
+    </section>
+    
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!--6. ახსენი რას აკეთებს CSS Media Queries და რატომ არის მნიშვნელოვანი responsive დიზაინშ
+ CSS Media Queries არის CSS-ის ფუნქცია, რომელიც სასუალებას გვაზლევს სხვადასხვა მოწყობილებით აისახოს საიტი 
+Media Queries-ის გამოყენებით, შეგიძლიათ განსაზღვროთ სხვადასხვა სტილები სხვადასხვა ეკრანების ზომებისთვის. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: pink;
+        }
+
+        h1 {
+            font-size: 24px;
+            color: rgb(217, 129, 28);
+        }
+
+        p {
+            font-size: 16px;
+            color: #131212;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 18px;
+            }
+
+            p {
+                font-size: 14px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <h1>yiyliyo</h1>
+    <p>ყიყლიყო არის გემრიელი საწმელი რომელიც შედგება კვერცხისგან და პურისგან.</p>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCS744lBq69xMuNspFP4v5bgW4drM1m-qxdA&s" alt="">
+    
+</body>
+</html>

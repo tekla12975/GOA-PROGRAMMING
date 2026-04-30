@@ -1,0 +1,43 @@
+<!--რა განსხვავებაა transition-სა და CSS Animation შორის? მოიყვანე მაგალითები,-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Transition, საშუალებას გვაძლევს გავაკეთოთ გარდაქმნები ელემენტებზე, როდესაც ისინი გადიან ერთი მდგომარეობიდან მეორეში. */
+            div {
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            transition: background-color 0.5s ease;
+        }
+
+        div:hover {
+            background-color: blue;
+        }
+
+        /* CSS Animation საშუალებას გვაძლევს ვამოძრაოთ და გარდაქმნატ HTML ელემენტებზე, მაგრამ ის უფრო რთულია */
+        div {
+            width: 100px;
+            height: 100px;
+            background-color: green;
+            animation: moveRight 3s infinite;
+        }
+
+        @keyframes moveRight {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(300px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div></div>
+    
+</body>
+</html>
