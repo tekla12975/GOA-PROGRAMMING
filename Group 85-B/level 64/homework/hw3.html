@@ -1,0 +1,28 @@
+<!--3. დაწერეთ სელექტორი, რომელიც შეცვლის ტექსტის ფერს ნებისმიერ p თეგზე, რომელიც მოთავსებულია header-ში, main-ში ან footer-ში. გამოიყენეთ :is().-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :is(header,main,footer){
+            color: rgb(91, 194, 91);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <p>yiyliyo1</p>
+    </header>
+
+
+    <main>
+        <p>yiyliyo2</p>
+    </main>
+
+    <footer>
+        <p>yiyliyo3</p>
+    </footer>
+</body>
+</html>

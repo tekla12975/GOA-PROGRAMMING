@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="index.html">
+    <title>Tenaliba.ge</title>
+    <link rel="icon" type="image/png" href="logoo.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=search" />
     <style>
         body {
-            background-color: #020617;
+           background-color: #1a1a1a;
         }
-        movies {
-    padding: 40px;
-    text-align: center;
-}
+  
 .movie-container {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -43,7 +43,7 @@
     left: 0;
     width: 100%;
     height: 100%;
-    background: linear-gradient(to top, rgba(0,0,0,0.9), rgba(0,0,0,0.3));
+    
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -79,12 +79,219 @@
 .overlay button:hover {
     background: darkred;
 }
+b {
+    margin-left: 25px;
+    font-size: 40px;
+}
+.paragraph {
+    margin-left: 25px;
+    color: gray;
+}
+.now  {
+    margin-left: 25px;
+    color: rgb(86, 1, 1);
+    font-size: 30px;
+}
+
+
+
+
+:root {
+  --bg: #1a1a1a;
+  --fg: #eaeaea;
+  --muted: #bdbdbd;
+  --accent: #ff4081;
+}
+
+.site-footer2 {
+  background: var(--bg);
+    color: var(--fg);
+    padding: 40px 20px;
+    border-top: 1px solid #333;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+    position: absolute;
+    width: 1350px;
+   
+}
+
+.footer-columns {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.footer-col h4 {
+  margin: 0 0 12px;
+  font-size: 1.1rem;
+  color: #fff;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col li {
+  margin: 6px 0;
+  color: var(--muted);
+}
+
+.socials a {
+  color: var(--fg);
+  text-decoration: none;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 28px;
+  border-top: 1px solid #333;
+  padding-top: 14px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+
+@media (max-width: 1024px) {
+  .footer-columns { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .footer-columns { grid-template-columns: 1fr; }
+  .site-footer { padding: 28px 12px; }
+}
+
+.site-footer {
+  padding: 40px 20px;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.footer-col {
+  min-width: 200px;
+  margin-left: 60px;
+}
+
+
+.footer-col h4 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: #ffffff;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col li {
+  margin-bottom: 8px;
+  color: #ccc;
+}
+
+
+.footer-col a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-col a:hover {
+  color: rgb(86, 1, 1);
+}
+
+
+.site-footer p {
+  text-align: center;
+  margin-top: 30px;
+  color: #888;
+  font-size: 14px;
+}
+
+
+
+
+
+.footer-col li:hover {
+  transform: translateX(5px);
+  transition: 0.3s;
+}
+
+.conteinerlogo {
+    position: relative;
+    align-items: center;
+    
+    padding: 15px 40px;
+    display: flex;
+    
+
+    
+}
+.conteinerlogo img {
+    height: 110px;
+    width: auto;
+    display: block;
+    margin-left: -35px;
+position: absolute;
+    margin-top: 18px;
+}
+
+.conteinerlogo a {
+    text-decoration: none;
+    color: inherit;
+    display: inline-block;
+}
+i {
+    font-size: 15px;
+    position: absolute;
+    top: 52px;
+    left: 1000px;
+    color: gray;
+  }
+
     </style>
 </head>
 <body>
+
+    <header class="header">
+        
+        <div class="logo">
+            <a href="index.html">
+            <img src="logoo.png" alt="logo">
+            </a>
+        </div>
+    <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="movies.html">Movies</a>
+        <a href="food.html">Food</a>
+    </nav>
+    
+
+    
+    <div class="div1">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="Search...">
+
+        </div>
+        <a href="login.html" class="login">Log in</a>
+    </div>
+
+    </header>
+    <br><br><br><br>
+    <b>Movies in Cinemas</b>
+    <p class="paragraph">Discover the Latest Movies and Timeless Classics,<br> All in One Place, Now Playing in Cinemas and Ready for Your Next Movie Night</p>
+<br>
+    <p class="now">Now Showing</p>
+ 
     <section class="movies">
 
-        <h2>Now Showing</h2>
+        
     
         <div class="movie-container">
     
@@ -92,15 +299,15 @@
                 <img src="img1.jpeg">
                 <div class="overlay">
                     <h3>Drama</h3>
-                    <button>ყიდვა </button>
+                    <a href="dramapage.html"><button>ყიდვა </button></a>
                 </div>
             </div>
     
             <div class="movie-card">
-                <img src="img2.jpg">
+                <img src="mario.jpg">
                 <div class="overlay">
-                    <h3>prison break</h3>
-                    <button>ყიდვა</button>
+                    <center><h3>The Super Mario Galaxy Movie</h3></center>
+                    <a href="mario.html"><button>ყიდვა</button></a>
                 </div>
             </div>
     
@@ -108,7 +315,7 @@
                 <img src="img3.jpeg">
                 <div class="overlay">
                     <h3>Avatar</h3>
-                    <button>ყიდვა</button>
+                    <a href="avatarpage.html"><button>ყიდვა</button></a>
                 </div>
             </div>
     
@@ -116,7 +323,7 @@
                 <img src="img4.jpg">
                 <div class="overlay">
                     <h3>Me before you</h3>
-                    <button>ყიდვა</button>
+                   <a href="mebeforeyoupage.html"> <button>ყიდვა</button></a>
                 </div>
             </div>
     
@@ -124,7 +331,7 @@
                 <img src="img5.jpg">
                 <div class="overlay">
                     <h3>The devil wears prada</h3>
-                    <button>ყიდვა</button>
+                    <a href="thedevilswearprada.html"><button>ყიდვა</button></a>
                 </div>
             </div>
     
@@ -132,83 +339,139 @@
                 <img src="img6.jpg">
                 <div class="overlay">
                     <h3>10 things i hate about you</h3>
-                    <button>ყიდვა</button>
+                    <a href="10thingsihateaboutupage.html"><button>ყიდვა</button></a>
                 </div>
             </div>
     
             <div class="movie-card">
-                <img src="img7.jpg">
+                <img src="imggg7.jpg">
                 <div class="overlay">
-                    <h3>Transformers one</h3>
-                    <button>ყიდვა</button>
+                    <h3>Scream 7</h3>
+                    <a href="scream.html"><button>ყიდვა</button></a>
                 </div>
             </div>
     
             <div class="movie-card">
-                <img src="img8.jpg">
+                <img src="imggg8.jpg">
                 <div class="overlay">
-                    <h3>Iron Man</h3>
-                    <button>ყიდვა</button>
+                    <h3>project hail mary</h3>
+                    <a href="projecthailmary.html"><button>ყიდვა</button></a>
                 </div>
             </div>
     
             <div class="movie-card">
-                <img src="img9.jpeg">
+                <img src="immg9.jpg">
                 <div class="overlay">
-                    <h3>Guardians of the galaxy</h3>
-                    <button>ყიდვა</button>
+                    <center><h3>Guardians of the Galaxy</h3></center>
+                    <a href="guardiansofthegalaxy.html"><button>ყიდვა</button></a>
                 </div>
             </div>
     
             <div class="movie-card">
                 <img src="img10.webp">
                 <div class="overlay">
-                    <h3>Micale jackson</h3>
-                    <button>ყიდვა</button>
+                    <h3>Michael Jackson</h3>
+                    <a href="michaeljekson.html"><button>ყიდვა</button></a>
                 </div>
             </div>
     
             <div class="movie-card">
-                <img src="img11.jpeg">
+                <img src="img11.jpg">
                 <div class="overlay">
                     <h3>My little pony</h3>
-                    <button>ყიდვა</button>
+                    <a href="mtlittlepony.html"><button>ყიდვა</button></a>
                 </div>
             </div>
     
             <div class="movie-card">
                 <img src="img12.jpg">
                 <div class="overlay">
-                    <h3>How to make 1m before grandma dies</h3>
-                    <button>ყიდვა</button>
+                    <center><h3>How to make million before Grandma dies</h3></center>
+                    <a href="howtomakemillionsbeforegrandmadies.html"><button>ყიდვა</button></a>
                 </div>
             </div>
     
             <div class="movie-card">
                 <img src="img13.jpg">
                 <div class="overlay">
-                    <h3>Fnaf2</h3>
-                    <button>ყიდვა</button>
+                    <h3>Five nights at Freddy's</h3>
+                    <a href="fnaf2.html"><button>ყიდვა</button></a>
                 </div>
             </div>
     
             <div class="movie-card">
                 <img src="img14.jpg">
                 <div class="overlay">
-                    <h3></h3>
-                    <button>ყიდვა</button>
+                    <h3>Marty Supreme</h3>
+                    <a href="martysupreme.html"><button>ყიდვა</button></a>
                 </div>
             </div>
     
             <div class="movie-card">
                 <img src="img15.jpg">
                 <div class="overlay">
-                    <h3>Matrix</h3>
-                    <button>ყიდვა</button>
+                    <h3>Hoppers</h3>
+                    <a href="hoppers.html"><button>ყიდვა</button></a>
                 </div>
     
             </div>
     </section>
+
+
+  <br><br><br><br>
+    <footer class="site-footer2">
+        <div class="conteinerlogo">
+            <a href="index.html">
+            <img src="logoo.png" alt="logo">
+            </a>
+        </div>
+  <div class="footer-columns">
+
+    <!-- კონტაქტი --> 
+    <section class="footer-col">
+      <h4>კონტაქტი</h4>
+      <ul>
+        <li>მისამართი: ქუჩა 675, ქალაქი</li>
+        <li>ტელეფონი: +99511222533</li>
+        <li>ელფოსტა: info@tenaliba.ge</li>
+      </ul>
+    </section>
+
+    <!-- სერვისები -->
+    <section class="footer-col">
+      <h4>სერვისები</h4>
+      <ul>
+        <li><a href="#">სერვისები</a></li>
+        <li><a href="#">ბილეთები</a></li>
+        <li><a href="#">ინფორმაცია</a></li>
+        <li><a href="#">რეზერვაციები</a></li>
+      </ul>
+    </section>
+
+    <!-- სოციალური -->
+    <section class="footer-col">
+      <h4>სოციალური</h4>
+      <ul class="socials">
+             <a href="https://www.facebook.com/nika11keshelava?mibextid=ZbWKwL"><img src="icons8-facebook-logo-48.png" alt="facebook logo"
+            width="50"
+            height="50">
+        </a>
+        <a href="https://www.instagram.com/goal_oriented_academy__goa?igsh=MTIxanU1bnl2MmN5Yg=="><img src="icons8-instagram-48.png" alt=""
+            width="50"
+            height="50"
+            ></a>
+       <!-- <li><a href="#">ფეისბუქი</a></li>
+        <li><a href="#">ინსტაგრამი</a></li>
+        <li><a href="#">YouTube</a></li>-->
+      </ul>
+    </section>
+
+  </div>
+
+  <div class="footer-bottom">
+    <small>© 2026 კომპანია. ყველა უფლება დაცულია.</small>
+  </div>
+</footer>
     
 </body>
 </html>

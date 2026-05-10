@@ -1,31 +1,46 @@
 body {
     margin: 0;
-    background-color: #020617;
+    background-color: #1a1a1a;
+    
     font-family: Arial, Helvetica, sans-serif;
     color: white;
 }
+
+
+
 .header {
+    height: 80px;
     display: flex;
     align-items: center;
+    padding: 10px 20px;
+    justify-content: space-between;
     
-    padding: 15px 40px;
 
 }
 .nav {
     display: flex;
-    gap: 30px;
+    gap: 25px;
     align-items: center;
+    position: relative;
+    margin-top: 15px;
+    left: -200px;
+   
+
+    
+    
 }
 
 .nav a {
     color: rgb(204, 204, 204);
     text-decoration: none;
     position: relative;
-    font-size: 20px;
+    font-size: 18px;
     transition: 0.3s;
-    border: 2px solid rgb(86, 1, 1);
+    border: 1px solid rgb(86, 1, 1);
     border-radius: 12px;
-    padding: 8px 18px ;
+    cursor: pointer;
+    padding: 10px 35px;
+    
 }
 
 .nav a:hover {
@@ -47,13 +62,15 @@ body {
     display: flex;
     align-items: center;
     gap: 10px;
-    margin-left: auto;
+    margin-top: 17px;
+    
 }
 
 .search-box {
-    background-color: rgba(255, 255, 255, 0.05);
+  background-color: #020617;
+
     padding: 12px 16px;
-    border-radius: 12px;
+    border-radius: 20px;
     width: 270px;
    
 }
@@ -63,16 +80,20 @@ body {
     border: none;
     color: white;
     outline: none;
+    margin-left: 18px;
+    font-size: 15px;
 }
 
 .login {
-    padding: 8px 18px ;
-    border: 2px solid rgb(86, 1, 1);
+    padding: 10px 35px;
+    border: 1px solid rgb(86, 1, 1);
     border-radius: 12px;
     color: white;
     text-decoration: none;
     transition: 0.3s;
-    font-size: 20px;
+    font-size: 18px;
+    cursor: pointer;
+
 }
 
 .login:hover {
@@ -82,15 +103,385 @@ body {
 
 .top-cover {
     width: 100%;
-    height: 600px;
+    height: 100%;
+    display: block;
+    
+   
 }
 .conteiner {
     width: 100%;
-    height: 600px;
-    position: relative;
+    height: 500px;
+    
+    
+    
 }
 
+.conteiner img {
+    width: 100%;
+    height: 100%;
+   object-fit:fill;
+    
+}
 .line {
     
     border: solid 0.1px rgb(82, 80, 80);
+}
+.logo {
+    position: relative;
+    align-items: center;
+    
+    padding: 15px 40px;
+    display: flex;
+    
+
+    
+}
+.logo img {
+    height: 90px;
+    width: auto;
+    display: block;
+    margin-left: -35px;
+
+    margin-top: 25px;
+}
+
+.logo a {
+    text-decoration: none;
+    color: inherit;
+    display: inline-block;
+}
+
+.p {
+    margin-left: 25px;
+    font-size: 30px;
+    
+}
+.allmovies {
+    margin-left: 1320px;
+    text-decoration: none;
+    color: rgb(86, 1, 1);
+    font-size: 17px;
+    opacity: 1;
+
+}
+
+.allmovies:hover {
+    opacity: 0.8;
+}
+
+
+.icon  {
+    display: flex;
+    align-items: center;
+    
+}
+
+
+.movie-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    padding: 20px;
+    
+}
+
+.movie-card {
+    position: relative;
+    height: 320px;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+
+.movie-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s ease;
+}
+
+
+.overlay {
+    position: absolute;
+    bottom: -100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    transition: 0.4s ease;
+}
+
+
+.movie-card:hover img {
+    transform: scale(1.1);
+}
+
+.movie-card:hover .overlay {
+    bottom: 0;
+}
+
+.overlay h3 {
+    color: white;
+    font-size: 20px;
+}
+
+.overlay button {
+    padding: 10px 20px;
+    border: none;
+    background: red;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.overlay button:hover {
+    background: darkred;
+}
+
+ 
+
+
+
+  
+  .conteinerlogo {
+    position: relative;
+    align-items: center;
+    
+    padding: 15px 40px;
+    display: flex;
+    
+
+    
+}
+.conteinerlogo img {
+    height: 110px;
+    width: auto;
+    display: block;
+    margin-left: -38px;
+position: absolute;
+    margin-top: 18px;
+}
+
+.conteinerlogo a {
+    text-decoration: none;
+    color: inherit;
+    display: inline-block;
+}
+
+.site-footer {
+    background: var(--bg);
+    color: var(--fg);
+    padding: 40px 20px;
+    border-top: 1px solid #333;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+    position: absolute;
+    width: 1400px;
+    margin-top: 600px;
+    margin-left: -20px;
+  }
+  
+  .footer-columns {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+ 
+  .footer-col h4 {
+    margin: 0 0 12px;
+    font-size: 1.1rem;
+    color: #ffffff;
+  }
+  
+  .footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .footer-col li {
+    margin: 6px 0;
+    color: var(--muted);
+  }
+  
+  .socials a {
+    color: var(--fg);
+    text-decoration: none;
+  }
+  
+  .footer-bottom {
+    text-align: center;
+    margin-top: 28px;
+    border-top: 1px solid #333;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-left: -20px;
+    width: 1440px;
+  }
+  
+  
+
+  
+  .site-footer {
+    padding: 40px 20px;
+  }
+  
+  .footer-columns {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  
+  .footer-col {
+    min-width: 200px;
+    margin-left: 40px;
+  }
+  
+  
+  .footer-col h4 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #ffffff;
+  }
+  
+  .footer-col ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-col li {
+    margin-bottom: 8px;
+    color: #ccc;
+  }
+  
+  
+  .footer-col a {
+    color: #ccc;
+    text-decoration: none;
+  }
+  
+  .footer-col a:hover {
+    color: rgb(86, 1, 1);
+  }
+  
+  
+  .site-footer p {
+    text-align: center;
+    margin-top: 30px;
+    color: #888;
+    font-size: 14px;
+  }
+  
+  
+  
+  
+  
+  .footer-col li:hover {
+    transform: translateX(5px);
+    transition: 0.3s;
+    color:rgb(86, 1, 1);
+  }
+  .search-box .material-symbols-outlined {
+    font-size: 20px;
+    position: absolute;
+    top: 49px;
+    left: 1000px;
+    color: gray;
+  }
+
+ .icon i  {
+    margin-left: 1px; 
+    color: rgb(86, 1, 1); 
+    font-size: 18px;
+    opacity: 1;
+  }
+
+ 
+  .movie-container2 {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 260px;
+    grid-template-columns: repeat((5, 1fr));
+    gap: 25px;
+    padding: 20px;
+   margin-left: -20px;
+   margin-top: 130px;
+   background-color: rgb(35, 35, 35);
+   width: 1400px;
+   height: 400px;
+   padding-top: 100px;
+   
+   
+    
+   
+}
+
+.movie-card2 {
+    position: relative;
+    height: 320px;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+
+.movie-card2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s ease;
+   
+}
+
+
+.overlay2 {
+    position: absolute;
+    bottom: -100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    transition: 0.4s ease;
+}
+
+
+.movie-card2:hover img {
+    transform: scale(1.1);
+}
+
+.movie-card2:hover .overlay {
+    bottom: 0;
+}
+
+.overlay h3 {
+  color: rgb(255, 255, 255); 
+    font-size: 20px;
+}
+
+
+
+
+ 
+
+.coming {
+  font-size: 30px;
+  position: absolute;
+  margin-top: 850px;
+  margin-left: 2px;
+  
 }

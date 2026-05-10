@@ -10,8 +10,8 @@
 
 
 let age=prompt("how old are u");
-if (age<18){
-    alert("connect is limited")
+if (age >= 18){
+    alert("you can buy tickets")
 }else {
-    alert("u are connected")
+    alert("age is limeted")
 }
