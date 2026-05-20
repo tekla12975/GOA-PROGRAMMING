@@ -2,12 +2,12 @@
 let person1 = {
     firstName: "yiyliyo",
     lastName: "yiyliyodze",
-    age: 30,
+    age: 33,
     birthDate: "1993-01-01",
     aging: function() {
         this.age += 1;
     },
     toString: function() {
-        return this.age + " წლის " + this.firstName + " " + this.lastName + " დაიბადა " + this.birthDate;
+        return this.firstName + " " + this.lastName + " დაიბადა " + this.birthDate + " და არის " + this.age + " წლის.";
     }
 };
